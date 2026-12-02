@@ -1043,7 +1043,7 @@
       <desc lang="EN">Limit queue history size</desc>
       <title lang="EN">Queue Limit</title>
     </plugin>
-    <plugin name="MarantzHTTP" category="hardware" creator="CypherMK" installations="7" link="https://forums.lyrion.org/forum/user-forums/3rd-party-software/1835219-announce-marantzhttp" maxTarget="*" minTarget="8.0" sha="3b2bbe0e5f8bec51b67a45b0af5118d5739a70b4" url="https://github.com/CypherMK/Lyrion-MarantzHTTP/releases/download/v2.3.2/MarantzHTTP.v2.3.2.zip" version="2.3.2">
+    <plugin name="MarantzHTTP" category="hardware" creator="CypherMK" installations="7" link="https://forums.lyrion.org/forum/user-forums/3rd-party-software/1835219-announce-marantzhttp" maxTarget="*" minTarget="8.0" sha="f2aa6d049870f0a325738b6da6f43e03b87ea3bb" url="https://github.com/CypherMK/Lyrion-MarantzHTTP/releases/download/v2.3.2/MarantzHTTP.v2.3.2.zip" version="2.3.2">
       <desc lang="EN">Control Marantz and Denon AVRs via HTTP with volume sync, power management, sound modes and room presets.</desc>
       <desc lang="NL">Bedien Marantz en Denon receivers via HTTP met volume sync, standby beheer, geluidsmodi en Dirac/Audyssey presets.</desc>
       <title lang="EN">Marantz HTTP Control</title>
